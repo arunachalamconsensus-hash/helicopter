@@ -1,0 +1,90 @@
+body{
+    background:#87CEEB;
+    overflow:hidden;
+}
+
+/* Sky Area */
+.sky{
+    width:100%;
+    height:100vh;
+    position:relative;
+}
+
+/* Helicopter Complete Unit */
+.helicopter{
+    position:absolute;
+    top:200px;
+    left:-300px;
+    animation:fly 12s linear infinite;
+}
+
+/* Helicopter Body */
+.body{
+    width:200px;
+    height:80px;
+    background:#b32424;
+    border-radius:80px 80px 50px 50px;
+    border:6px solid black;
+    position:absolute;
+}
+
+/* Tail */
+.tail{
+    width:130px;
+    height:20px;
+    background:#b32424;
+    border:6px solid black;
+    border-radius:10px;
+    position:absolute;
+    top:25px;
+    left:190px;
+}
+
+/* Tail Rotor */
+.tail-rotor{
+    height:40px;
+    width:40px;
+    border-radius:50%;
+    border:4px solid black;
+    position:absolute;
+    top:10px;
+    left:305px;
+    animation:spin 0.2s linear infinite;
+}
+
+/* Main Top Rotor */
+.rotor{
+    width:260px;
+    height:10px;
+    background:black;
+    position:absolute;
+    top:-15px;
+    left:-30px;
+    border-radius:5px;
+    animation:spin 0.25s linear infinite;
+}
+
+/* Landing Bars */
+.leg{
+    width:80px;
+    height:10px;
+    background:black;
+    position:absolute;
+    top:85px;
+}
+.l1{ left:20px; }
+.l2{ left:100px; }
+
+/* Spinning Rotors Animation */
+@keyframes spin{
+    0%{ transform:rotate(0deg);}
+    100%{ transform:rotate(360deg);}
+}
+
+/* Fly Across Sky */
+@keyframes fly{
+    0%{ left:-300px; transform:scaleX(-1);}
+    50%{ left:120%; transform:scaleX(-1);}
+    51%{ transform:scaleX(1);} /* turns around */
+    100%{ left:-300px; transform:scaleX(1);}
+}
